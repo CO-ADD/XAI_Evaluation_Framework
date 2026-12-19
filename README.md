@@ -2,13 +2,13 @@
 
 A comprehensive framework for training and evaluating explainable AI (XAI) methods in drug discovery using multiple machine learning architectures. This repository implements three distinct model architectures (CNN, Random Forest, and RGCN) and provides a hierarchical four-tier evaluation framework for assessing the quality and reliability of their explanations.
 
-## Source
-This is a copy of the [Original Code Repository] (https://github.com/MujeebOnawole/XAI_Evaluation_Framework_for_Drug_Discovery repository)
+#### Source
+This is a copy of the Original Code Repository at <https://github.com/MujeebOnawole/XAI_Evaluation_Framework_for_Drug_Discovery>
 
-### Data 
+#### Data 
 Training and evalutaion Data, Checkpoints and Code available at <https://zenodo.org/records/17678160> 
 
-### Publication 
+#### Publication 
 Onawole, A.T., Blaskovich, M.A.T. & Zuegg, J. Framework for evaluating explainable AI in antimicrobial drug discovery. *J Cheminform* **18**, 81 (2026). https://doi.org/10.1186/s13321-026-01200-x
 
 ```bibtex
